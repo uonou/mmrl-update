@@ -1,6 +1,6 @@
 {
-  "version": "7.0.1-ci",
-  "versionCode": 701,
-  "zipUrl": "https://github.com/eritpchy/FingerprintPay/releases/download/7.0.1-ci/zygisk-module-xfingerprint-pay-all-v7.0.1-release.zip",
+  "version": "7.1.1-ci",
+  "versionCode": 711,
+  "zipUrl": "https://github.com/eritpchy/FingerprintPay/releases/download/7.1.1-ci/zygisk-module-xfingerprint-pay-all-v7.1.1-release.zip",
   "changelog": "https://raw.githubusercontent.com/misak10/mmrl-update/main/src/FingerprintPay/changelog.md"
 }
