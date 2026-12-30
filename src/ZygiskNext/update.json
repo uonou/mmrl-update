@@ -1,6 +1,6 @@
 {
-  "version": "v1.5.3",
-  "versionCode": 153,
-  "zipUrl": "https://github.com/Dr-TSNG/ZygiskNext/releases/download/v1.5.3/Zygisk-Next-1.5.3-880-22a1bf5-release.zip",
+  "version": "v1.5.4",
+  "versionCode": 154,
+  "zipUrl": "https://github.com/Dr-TSNG/ZygiskNext/releases/download/v1.5.4/Zygisk-Next-1.5.4-905-8e766fa-release.zip",
   "changelog": "https://raw.githubusercontent.com/misak10/mmrl-update/main/src/ZygiskNext/changelog.md"
 }

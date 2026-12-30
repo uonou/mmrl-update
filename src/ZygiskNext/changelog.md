@@ -1,11 +1,17 @@
-适配 Android 17 QPR3
-修复一些死锁问题
-修复 16KB 页面兼容问题
-修复其他问题
+- 提升 root 实现最低要求：Magisk 31.1+；KernelSU 内核 UAPI 7+ （3.3.2+）
+- 支持 StepOS 16
+- 点击模块操作按钮可查看运行状态，30 秒内再次进入可收集并分享日志
+- 完善异常提示和日志收集，方便排查模块无法工作的问题
+- 修复其他一些问题
 
-Added support for Android 17 QPR3
-Fixed some deadlock issues
-Fixed compatibility with 16 KB page sizes
-Fixed some other issues
+---
 
-SHA256: 186a0a26c9fcb895af1954b42de831433c23d72d1bd0758b986069154359db67
+- Bump minimum root solution requirements: Magisk 31.1+; KernelSU kernel UAPI 7+ (3.3.2+)
+- Add support for StepOS 16
+- Tap the module action button to view its status; open it again within 30 seconds to collect and share logs
+- Improve error messages and log collection to help troubleshoot module issues
+- Fix some other issues
+
+---
+
+SHA256: da8a16694d02d0670651d67e7f3398c260ded3bd7a7f15bdb575e5decc508cfa
